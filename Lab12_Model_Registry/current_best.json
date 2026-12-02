@@ -1,0 +1,6 @@
+{
+    "promoted_at": "2026-12-02T05:41:05.751006+00:00",
+    "version": "v1",
+    "model_path": "models/v1/model.joblib",
+    "accuracy": 0.89
+}

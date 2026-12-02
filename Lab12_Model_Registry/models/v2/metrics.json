@@ -1,0 +1,9 @@
+{
+    "version": "v2",
+    "algorithm": "RandomForestClassifier",
+    "accuracy": 0.88,
+    "params": {
+        "n_estimators": 50,
+        "max_depth": 5
+    }
+}

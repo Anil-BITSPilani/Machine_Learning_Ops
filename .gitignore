@@ -8,3 +8,6 @@ __pycache__/
 *.pt
 *.h5
 Lab2_Model_inference/google_model/
+Graded_Assignment.zip
+*.docx
+*.pdf

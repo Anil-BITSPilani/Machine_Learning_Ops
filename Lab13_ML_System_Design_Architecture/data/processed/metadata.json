@@ -1,0 +1,13 @@
+{
+  "raw_path": "/Users/minalghatge/Downloads/MS-BITS/Sem3/MLM/Lab13_ML_System_Design_Architecture/data/raw/iris.csv",
+  "processed_path": "/Users/minalghatge/Downloads/MS-BITS/Sem3/MLM/Lab13_ML_System_Design_Architecture/data/processed/iris_features.csv",
+  "feature_columns": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width",
+    "petal_length_width_ratio"
+  ],
+  "target_column": "species",
+  "rows": 150
+}
